@@ -14,6 +14,6 @@
 
 ***
 
-<img width="2416" height="1604" alt="image" src="https://github.com/user-attachments/assets/5ab7cbf8-5de6-498f-b540-26acb3a4d808" />
+<img width="2416" height="1000" alt="image" src="https://github.com/user-attachments/assets/5ab7cbf8-5de6-498f-b540-26acb3a4d808" />
 
 
